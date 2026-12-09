@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>MPU 1 · Turbin Uap &amp; Turbin Gas Kapal</title>
+<meta name="claude:search" content="Web app pembelajaran maritim untuk taruna Teknika: turbin uap, turbin gas, cargo pump COPT, LPG, LNG, BOG, COGES. Ada navbar, popup materi, tautan Google, Pinterest dan YouTube, animasi dan kuis. Tema navy dan emas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#060d1c;--bg2:#0b1930;--card:#0f2040;--gold:#d4af37;--gold2:#f3d98b;--txt:#e8edf7;--mut:#9fb0cc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#14305c55,transparent),var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;margin:0}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;padding:12px 5vw;background:#060d1ccc;backdrop-filter:blur(12px);border-bottom:1px solid #d4af3733}
+.logo{font:800 18px Cinzel,serif;color:var(--gold);margin-right:auto;letter-spacing:1px}
+nav a.l{padding:8px 14px;border-radius:99px;font-size:14px;color:var(--mut);transition:.2s}
+nav a.l:hover{color:#111;background:var(--gold)}
+#burger{display:none;background:none;border:1px solid var(--gold);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:18px}
+@media(max-width:860px){#burger{display:block}#menu{display:none;position:absolute;top:100%;left:0;right:0;background:#060d1cf5;flex-direction:column;padding:12px 5vw}#menu.o{display:flex}}
+#menu{display:flex;gap:4px}
+section{padding:80px 5vw;max-width:1200px;margin:auto}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;text-transform:uppercase}
+h2{font-size:clamp(26px,4vw,40px);margin:8px 0 10px;background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);max-width:720px;margin-bottom:34px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;min-height:86vh}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5.4vw,60px);line-height:1.1;color:#fff}.hero h1 span{color:var(--gold)}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;font-weight:700;cursor:pointer;border:1px solid var(--gold);transition:.2s;font-size:14px;font-family:inherit}
+.b1{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#161100}.b1:hover{transform:translateY(-2px);box-shadow:0 8px 24px #d4af3755}
+.b2{background:transparent;color:var(--gold)}.b2:hover{background:#d4af3722}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.chip{font-size:12px;padding:4px 12px;border:1px solid #d4af3755;border-radius:99px;color:var(--gold2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid #d4af3733;border-radius:18px;padding:22px;cursor:pointer;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 16px 40px #0008,0 0 0 1px #d4af3755}
+.card .ic{font-size:30px}.card h3{font-size:17px;margin:8px 0 6px;color:var(--gold2)}.card p{margin:0;color:var(--mut);font-size:14px}
+.card .tag{position:absolute;top:14px;right:14px;font-size:11px;color:var(--gold)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:9px 18px;border-radius:99px;border:1px solid #d4af3755;background:none;color:var(--mut);cursor:pointer;font:600 14px Inter,sans-serif}
+.tab.a{background:var(--gold);color:#161100}
+.panel{background:var(--card);border:1px solid #d4af3733;border-radius:20px;padding:26px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0}
+.node{padding:10px 14px;border-radius:12px;background:#0a1830;border:1px solid var(--gold);font-size:13px;font-weight:600;animation:pulse 3s infinite}
+.arr{color:var(--gold);font-size:20px;animation:mv 1.2s infinite}
+@keyframes mv{50%{transform:translateX(5px)}}@keyframes pulse{50%{box-shadow:0 0 16px #d4af3766}}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.lk{font-size:13px;font-weight:600;padding:8px 14px;border-radius:10px;background:#16294b;border:1px solid #2b4677;transition:.2s}
+.lk:hover{border-color:var(--gold);color:var(--gold2)}
+.lk.g{border-color:#4285f4aa}.lk.p{border-color:#e60023aa}.lk.y{border-color:#ff0000aa}
+.search{display:flex;gap:8px;flex-wrap:wrap}
+.search input{flex:1;min-width:220px;padding:13px 18px;border-radius:99px;border:1px solid var(--gold);background:#081327;color:#fff;font:15px Inter}
+#ov{position:fixed;inset:0;background:#000b;backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+#ov.o{display:flex}
+.modal{background:linear-gradient(160deg,#10244a,#091428);border:1px solid var(--gold);border-radius:22px;max-width:640px;width:100%;max-height:88vh;overflow:auto;padding:28px;position:relative;animation:pop .3s}
+@keyframes pop{from{transform:scale(.92);opacity:0}}
+.modal h3{font-size:24px;color:var(--gold2)}.modal ul{padding-left:20px;color:#cfd9ec}.modal .x{position:absolute;top:12px;right:14px;background:none;border:0;color:var(--gold);font-size:26px;cursor:pointer}
+.warn{border-left:3px solid var(--gold);padding:8px 14px;background:#d4af3714;border-radius:0 10px 10px 0;font-size:14px;color:var(--gold2)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 16px;border-radius:12px;border:1px solid #2b4677;background:#0a1830;color:var(--txt);cursor:pointer;font:15px Inter}
+.opt:hover{border-color:var(--gold)}.opt.ok{background:#12502e;border-color:#3ddc84}.opt.no{background:#5a1a24;border-color:#ff6b7a}
+footer{text-align:center;padding:40px 5vw 60px;border-top:1px solid #d4af3733;color:var(--mut)}footer b{color:var(--gold)}
+.sea{animation:wave 6s linear infinite}@keyframes wave{to{transform:translateX(-120px)}}
+.spin{transform-origin:150px 150px;animation:sp 3s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.bob{animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}
+.smoke{animation:sm 3s infinite}@keyframes sm{from{opacity:.7}to{opacity:0;transform:translate(14px,-30px)}}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#home">⚓ MPU 1 · TURBIN</a>
+<button id="burger" aria-label="Menu">☰</button>
+<div id="menu">
+<a class="l" href="#home">Beranda</a><a class="l" href="#materi">Materi</a><a class="l" href="#sistem">Sistem Kapal</a><a class="l" href="#animasi">Animasi</a><a class="l" href="#video">Video Kapal</a><a class="l" href="#cari">Cari</a><a class="l" href="#kuis">Kuis</a>
+</div>
+</nav>
+
+<section id="home" class="hero">
+<div>
+<div class="eyebrow">Politeknik Pelayaran Surabaya · D-III Teknika 1A</div>
+<h1>Aplikasi <span>Turbin Uap &amp; Turbin Gas</span> pada Cargo Pump &amp; Pembangkit Listrik Kapal</h1>
+<p class="sub">Dari boiler hingga cargo pump, dari BOG hingga COGES. Belajar membaca aliran energi, bukan sekadar menghafal definisi.</p>
+<div class="chips"><span class="chip">Minggu 14–16</span><span class="chip">25 Slide</span><span class="chip">COPT · LPG · LNG</span></div>
+<a class="btn b1" href="#materi">Mulai Belajar</a> <a class="btn b2" href="#kuis">Uji Kemampuan</a>
+</div>
+<svg viewBox="0 0 600 340" role="img" aria-label="Ilustrasi kapal tanker dan turbin">
+<defs><linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset="1" stop-color="#b8901f"/></linearGradient>
+<radialGradient id="mn"><stop offset="0" stop-color="#d4af3755"/><stop offset="1" stop-color="#0000"/></radialGradient></defs>
+<circle cx="470" cy="80" r="90" fill="url(#mn)"/><circle cx="470" cy="80" r="26" fill="#f3d98b" opacity=".85"/>
+<g class="bob">
+<path d="M40 190h470l-40 60H85z" fill="#13294f" stroke="url(#gd)" stroke-width="2.5"/>
+<rect x="60" y="176" width="300" height="14" fill="#0b1930" stroke="#d4af37"/>
+<g fill="#16305c" stroke="#d4af37"><rect x="80" y="152" width="60" height="24" rx="12"/><rect x="150" y="152" width="60" height="24" rx="12"/><rect x="220" y="152" width="60" height="24" rx="12"/></g>
+<rect x="395" y="130" width="70" height="60" fill="#0f2040" stroke="#d4af37"/><rect x="405" y="104" width="30" height="26" fill="#13294f" stroke="#d4af37"/>
+<rect x="445" y="96" width="14" height="34" fill="url(#gd)"/>
+<circle class="smoke" cx="452" cy="88" r="9" fill="#9fb0cc"/><circle class="smoke" cx="452" cy="88" r="7" fill="#9fb0cc" style="animation-delay:1.4s"/>
+<g fill="#f3d98b"><circle cx="150" cy="222" r="4"/><circle cx="190" cy="222" r="4"/><circle cx="230" cy="222" r="4"/><circle cx="270" cy="222" r="4"/></g>
+</g>
+<g class="sea" opacity=".9"><path d="M-120 255q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" fill="none" stroke="#d4af37" stroke-width="2"/><path d="M-90 275q30-14 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" fill="none" stroke="#3b6bb5" stroke-width="2"/></g>
+<g transform="translate(20 -10) scale(.55)"><circle cx="150" cy="150" r="96" fill="#0a1830" stroke="url(#gd)" stroke-width="4"/>
+<g class="spin" fill="url(#gd)"><path id="bl" d="M150 150L135 62Q150 40 165 62z"/><use href="#bl" transform="rotate(45 150 150)"/><use href="#bl" transform="rotate(90 150 150)"/><use href="#bl" transform="rotate(135 150 150)"/><use href="#bl" transform="rotate(180 150 150)"/><use href="#bl" transform="rotate(225 150 150)"/><use href="#bl" transform="rotate(270 150 150)"/><use href="#bl" transform="rotate(315 150 150)"/></g><circle cx="150" cy="150" r="16" fill="#060d1c" stroke="#d4af37" stroke-width="3"/></g>
+</svg>
+</section>
+
+<section id="materi">
+<div class="eyebrow">Peta Materi</div><h2>Klik kartu untuk membuka materi</h2>
+<p class="sub">Setiap popup berisi ringkasan, poin keselamatan, dan tautan pencarian Google, Google Images, Pinterest dan YouTube.</p>
+<div class="grid" id="topics"></div>
+</section>
+
+<section id="sistem">
+<div class="eyebrow">Aliran Energi</div><h2>Telusuri sistem per jenis kapal</h2>
+<div class="tabs" id="tabs"></div>
+<div class="panel" id="panel"></div>
+</section>
+
+<section id="animasi">
+<div class="eyebrow">Animasi</div><h2>Animasi Boiler, Turbin Gas &amp; Turbin Uap</h2>
+<p class="sub">Tombol membuka hasil pencarian video animasi di YouTube, Google dan Pinterest di tab baru.</p>
+<div class="grid" id="anim"></div>
+</section>
+
+<section id="video">
+<div class="eyebrow">Video Kapal</div><h2>Kapal yang memakai sistem ini</h2>
+<div class="grid" id="vid"></div>
+</section>
+
+<section id="cari">
+<div class="eyebrow">Pencarian Bebas</div><h2>Cari gambar, diagram &amp; video</h2>
+<p class="sub">Ketik topik, lalu pilih mesin pencari.</p>
+<div class="panel">
+<div class="search"><input id="q" value="steam turbine cargo oil pump tanker" aria-label="Kata kunci"></div>
+<div class="links" id="sl"></div>
+</div>
+</section>
+
+<section id="kuis">
+<div class="eyebrow">Taruna Pintar</div><h2>Kuis Cepat</h2>
+<div class="panel" id="quiz"></div>
+</section>
+
+<footer>
+<p><b>Dibuat oleh Rafael Sukirno, CE</b><br>Dosen Maritim · Universitas Hangtuah &amp; POLTEKPEL Surabaya · Founder Marine English Course</p>
+<p style="font-size:13px">Dari Pelaut Untuk Pelaut · Materi bersifat pembelajaran. Prosedur aktual wajib mengikuti manual pabrikan, SMS dan instruksi Chief Engineer.</p>
+</footer>
+
+<div id="ov"><div class="modal" id="md"></div></div>
+
+<script>
+const E=encodeURIComponent,
+G=q=>'https://www.google.com/search?q='+E(q),
+GI=q=>'https://www.google.com/search?tbm=isch&q='+E(q),
+PI=q=>'https://www.pinterest.com/search/pins/?q='+E(q),
+YT=q=>'https://www.youtube.com/results?search_query='+E(q);
+const L=q=>`<div class="links"><a class="lk g" target="_blank" rel="noopener" href="${G(q)}">🔎 Google</a><a class="lk g" target="_blank" rel="noopener" href="${GI(q)}">🖼 Google Images</a><a class="lk p" target="_blank" rel="noopener" href="${PI(q)}">📌 Pinterest</a><a class="lk y" target="_blank" rel="noopener" href="${YT(q)}">▶ YouTube</a></div>`;
+const T=[
+["🛢","Jenis Kapal &amp; Muatan","Slide 1–2","Oil tanker, LPG carrier, LNG carrier dan FPSO punya muatan, pompa dan sistem energi berbeda.",["Oil tanker: cargo oil pump, dapat digerakkan COPT","LPG: deepwell atau submerged pump","LNG: submerged electric cargo pump, muatan sekitar −162°C","Jangan menyamakan semua kapal tanker"],"oil tanker LPG LNG carrier cargo system"],
+["⚠️","Hazardous Area","Slide 4","Tiga unsur api: fuel, oxygen, ignition source. Zone 0, 1 dan 2 menentukan peralatan yang boleh dipasang.",["Motor listrik tidak otomatis dilarang di pump room","Yang dilarang: peralatan tidak sesuai klasifikasi dan sertifikasi Ex","Gas detector naik: hentikan operasi sesuai prosedur, jangan lanjut memompa","Pendukung: ventilasi dan emergency shutdown"],"hazardous area zone 0 1 2 tanker pump room Ex equipment"],
+["🔄","Siklus Rankine &amp; Brayton","Slide 5","Rankine: boiler → turbin uap → kondensor → feed pump. Brayton: compressor → combustor → turbin → exhaust.",["Rankine untuk COPT dan turbo-generator","Brayton untuk gas turbine generator","HRSG memakai panas buang gas turbine untuk membuat uap","Tidak semua gas turbine punya HRSG"],"rankine cycle brayton cycle marine"],
+["💨","COPT (Cargo Oil Pump Turbine)","Slide 6–8","Turbin uap memutar pompa sentrifugal. Turbin tidak memompa minyak secara langsung.",["Turbin di engine room, pompa di pump room","Poros melewati bulkhead stuffing box","Komponen: casing, nozzle, rotor, bearing, governor, reduction gear","Bedakan rotor turbin dengan impeller pompa"],"cargo oil pump turbine COPT tanker"],
+["♨️","Siklus Uap &amp; Pelumasan COPT","Slide 9–10","Boiler → stop/control valve → turbin → kondensor → hotwell → feed water.",["Angka 16 bar hanya contoh, lihat nameplate dan manual","Lube oil: sump → pompa → filter → cooler → bearing → sump","Jangan start jika tekanan pelumas belum cukup","Waspadai low LO pressure dan getaran bearing"],"steam turbine lube oil system marine"],
+["🎛","Governor &amp; Safety Device","Slide 11–12","Governor mengatur putaran, control valve mengatur uap, cargo valve mengatur aliran minyak.",["Overspeed trip, low LO trip, vibration trip","Pantau vacuum kondensor","Susunan trip berbeda tiap kapal: cek cause-and-effect diagram","Kecepatan pompa bukan satu-satunya penentu debit"],"steam turbine governor overspeed trip"],
+["🚀","Start, Warming-up &amp; Stop","Slide 13","Warming-up bertahap mencegah thermal shock dan water hammer.",["Cek lube oil, pendingin, drain dan steam trap","Buang kondensat sebelum menaikkan uap","Naikkan kecepatan bertahap sambil monitor parameter","Ini kerangka belajar, bukan instruksi start aktual"],"steam turbine warming up water hammer"],
+["🧊","LPG &amp; LNG Cargo Pump","Slide 14–16","LPG bertekanan atau didinginkan; LNG kriogenik. Pompa LNG terendam dengan motor khusus kriogenik.",["Propana sekitar −42°C, butana sekitar −0,5°C pada tekanan atmosfer","Deepwell pump: poros panjang, penggerak di atas","Submerged pump: pompa dan motor satu unit terendam","Aman bukan hanya karena tak ada oksigen di tangki"],"LNG submerged cargo pump Framo"],
+["🔥","Boil-Off Gas (BOG)","Slide 17","BOG adalah sumber energi sekaligus sesuatu yang harus dikendalikan.",["Tangki → BOG header → kompresor → heater/regulator → GVU → konsumen","Kekurangan gas: forcing vaporizer","Kelebihan gas: gas combustion unit atau dikirim ke darat","Angka 0,15% per hari bukan angka pasti semua kapal"],"LNG boil off gas compressor system ship"],
+["⚡","Generator Uap &amp; Gas Turbine","Slide 18–19","Turbin adalah penggerak, generator penghasil listrik, pompa pemindah fluida.",["Boiler → turbin uap → generator → switchboard → MCC","Gas turbine: intake → compressor → combustor → turbin → generator","Kelemahan: fouling compressor dan sensitif udara masuk","Tidak semua LNG carrier memakai steam turbine generator"],"marine gas turbine generator LNG carrier"],
+["♻️","COGES","Slide 20","Combined Gas and Steam: gas turbine + HRSG + steam turbine generator.",["Gas buang memanaskan air di HRSG","Uap menggerakkan steam turbine generator","Diagram adalah konsep, susunan aktual berbeda","Referensi: Energies 2024, MDPI"],"COGES combined gas and steam LNG carrier"],
+["🔌","Manajemen Daya &amp; Troubleshooting","Slide 21–25","Menyalakan banyak pompa serentak tanpa cek load balance dapat memicu overload atau blackout.",["Cek generator online, load balance, starting current","Kavitasi: level turun → NPSH turun → getaran dan pitting","Vacuum turun → back pressure naik → output turbin turun","Koordinasi CCR dan Engine Control Room"],"pump cavitation NPSH marine blackout cargo pump"]];
+const $=s=>document.querySelector(s);
+$('#topics').innerHTML=T.map((t,i)=>`<div class="card" onclick="op(${i})" tabindex="0" onkeydown="if(event.key==='Enter')op(${i})"><span class="tag">${t[2]}</span><div class="ic">${t[0]}</div><h3>${t[1]}</h3><p>${t[3]}</p></div>`).join('');
+function open_(h){$('#md').innerHTML='<button class="x" aria-label="Tutup" onclick="cl()">×</button>'+h;$('#ov').classList.add('o')}
+function cl(){$('#ov').classList.remove('o')}
+function op(i){const t=T[i];open_(`<h3>${t[0]} ${t[1]}</h3><p style="color:var(--mut)">${t[2]} · ${t[3]}</p><ul>${t[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="warn">Prosedur aktual wajib mengikuti manual pabrikan, SMS dan instruksi Chief Engineer.</div>${L(t[5])}`)}
+$('#ov').onclick=e=>{if(e.target.id==='ov')cl()};addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
+$('#burger').onclick=()=>$('#menu').classList.toggle('o');
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>$('#menu').classList.remove('o'));
+const S=[
+["Oil Tanker (COPT)",["Boiler","Steam Turbine","Reduction Gear","Poros + Bulkhead Box","Cargo Oil Pump","Manifold"],"Turbin di engine room, pompa di pump room. Uap buang → kondensor → feed water kembali ke boiler.","COPT steam turbine cargo oil pump tanker engine room"],
+["LPG Carrier",["Cargo Tank","Deepwell Pump","Discharge Column","Deck Line","Manifold"],"Penggerak listrik atau hidrolik di atas tangki, poros panjang ke impeller di dasar.","LPG carrier deepwell pump cargo"],
+["LNG Carrier",["LNG Tank","Submerged Pump","Discharge Line","Manifold"],"Pompa dan motor satu unit terendam, dirancang kriogenik dengan proteksi level rendah.","LNG carrier submerged cargo pump"],
+["BOG ke Pembangkit",["LNG Tank","BOG Header","BOG Compressor","Heater / GVU","Gas Turbine / DFDE / Boiler"],"Tekanan dan temperatur gas harus sesuai spesifikasi konsumen. Ada gas detection dan ESD.","LNG boil off gas fuel gas system"],
+["COGES",["Udara + BOG","Gas Turbine","Generator","Exhaust → HRSG","Steam Turbine Gen","Switchboard"],"Gas buang gas turbine membuat uap di HRSG untuk steam turbine generator.","COGES gas turbine HRSG steam turbine ship"]];
+$('#tabs').innerHTML=S.map((s,i)=>`<button class="tab" onclick="ts(${i})">${s[0]}</button>`).join('');
+function ts(i){document.querySelectorAll('.tab').forEach((b,j)=>b.classList.toggle('a',i===j));const s=S[i];$('#panel').innerHTML=`<h3 style="color:var(--gold2)">${s[0]}</h3><div class="flow">${s[1].map(n=>`<span class="node">${n}</span>`).join('<span class="arr">➜</span>')}</div><p style="color:var(--mut)">${s[2]}</p>${L(s[3])}`}
+ts(0);
+const A=[["♨️","Animasi Boiler","marine boiler working animation"],["🌀","Animasi Turbin Gas","gas turbine working animation 3D"],["💨","Animasi Turbin Uap","steam turbine working animation 3D"],["🧊","Animasi Sistem LNG","LNG carrier cargo system animation"]];
+$('#anim').innerHTML=A.map(a=>`<div class="card" style="cursor:default"><div class="ic">${a[0]}</div><h3>${a[1]}</h3>${L(a[2])}</div>`).join('');
+const V=[["🚢","Oil Tanker + COPT","oil tanker steam turbine cargo pump room video"],["🧊","LNG Carrier Steam Turbine","LNG carrier steam turbine engine room video"],["⚡","LNG Carrier COGES / DFDE","LNG carrier gas turbine generator video"],["🔥","LPG Carrier","LPG carrier ship cargo operation video"],["🛳","Kapal Pesiar Turbin Gas","cruise ship gas turbine engine video"],["🏭","FPSO","FPSO gas turbine generator video"]];
+$('#vid').innerHTML=V.map(a=>`<div class="card" style="cursor:default"><div class="ic">${a[0]}</div><h3>${a[1]}</h3>${L(a[2])}</div>`).join('');
+const q=$('#q');function sl(){$('#sl').innerHTML=L(q.value||'marine steam turbine').slice(19,-6)}q.oninput=sl;sl();
+const Q=[["Apa fungsi COPT?",["Memompa minyak langsung tanpa pompa","Turbin uap memutar pompa sentrifugal","Menghasilkan listrik utama","Mendinginkan muatan"],1],
+["Siklus yang dipakai gas turbine?",["Rankine","Brayton","Diesel","Otto"],1],
+["Jika gas detector pump room naik, tindakan yang benar?",["Tetap pompa agar cepat selesai","Naikkan rpm pompa","Ikuti prosedur keselamatan, jangan lanjut operasi","Matikan ventilasi"],2],
+["Mengapa warming-up jalur uap penting?",["Estetika","Mencegah thermal shock dan water hammer","Menaikkan tekanan lube oil","Mengurangi BOG"],1],
+["Fungsi HRSG pada COGES?",["Memampatkan udara","Mengubah panas gas buang menjadi uap","Menurunkan temperatur LNG","Mengatur governor"],1]];
+let qi=0,sc=0;
+function rq(){const e=$('#quiz');if(qi>=Q.length){e.innerHTML=`<h3 style="color:var(--gold2)">Skor: ${sc} / ${Q.length}</h3><p style="color:var(--mut)">${sc>=4?'Luar biasa, taruna pintar! ⚓':'Pelajari lagi materi di atas, lalu coba kembali.'}</p><button class="btn b1" onclick="qi=0;sc=0;rq()">Ulangi</button>`;return}
+const x=Q[qi];e.innerHTML=`<p class="eyebrow">Soal ${qi+1} dari ${Q.length}</p><h3 style="font-size:19px">${x[0]}</h3>${x[1].map((o,i)=>`<button class="opt" onclick="an(this,${i})">${o}</button>`).join('')}`}
+function an(b,i){const x=Q[qi],o=document.querySelectorAll('.opt');if(o[0].disabled)return;o.forEach(z=>z.disabled=true);o[x[2]].classList.add('ok');if(i===x[2])sc++;else b.classList.add('no');setTimeout(()=>{qi++;rq()},1200)}
+rq();
+</script>
+</body>
+</html>
